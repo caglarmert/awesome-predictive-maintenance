@@ -53,6 +53,7 @@ For contributing to this list (or any awesome list) please follow the following 
 + [[ARAKAT]](https://github.com/arakat-community/arakat)
 + [[Predictive_Maintenance_using_Machine-Learning_Microsoft_Casestudy]](https://github.com/ashishpatel26/Predictive_Maintenance_using_Machine-Learning_Microsoft_Casestudy)
 + [[Predictive-Maintenance-using-LSTM]](https://github.com/umbertogriffo/Predictive-Maintenance-using-LSTM)
++ [[Industrial PHM OpenLab]](https://github.com/huangfeihong123/industrial-phm-openlab) - Reproducible eight-page predictive-maintenance demo with fixed-seed synthetic data and a read-only API.
 
 ### Datasets
 + oil Moisture Active Passive satellite (SMAP) and the Curiosity Rover on Mars (MSL) [[Dataset]](https://s3-us-west-2.amazonaws.com/telemanom/data.zip)
